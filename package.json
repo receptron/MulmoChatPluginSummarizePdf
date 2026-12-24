@@ -53,7 +53,6 @@
     "eslint-plugin-vue": "^10.13.0",
     "globals": "^17.15.0",
     "gui-chat-protocol": "^2.3.0",
-    "marked": "^18.4.0",
     "prettier": "^3.10.2",
     "scoria": "^0.4.1",
     "tailwindcss": "^4.3.5",
@@ -78,5 +77,7 @@
     "minimatch": "^11.0.5",
     "glob": "^14.0.4"
   },
-  "dependencies": {}
+  "dependencies": {
+    "marked": "^18.4.0"
+  }
 }
