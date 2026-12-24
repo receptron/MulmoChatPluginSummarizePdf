@@ -18,6 +18,7 @@ https://github.com/receptron/GUIChatPluginTemplate/blob/main/CLAUDE.md
 
 ### Dependencies
 - `gui-chat-protocol`: Core protocol for GUI Chat plugins
+- `marked`: Renders the summary in the Vue view. The build keeps it external, so it must stay in `dependencies`
 
 ## Updating This Document
 
