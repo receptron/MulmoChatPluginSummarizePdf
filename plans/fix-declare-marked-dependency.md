@@ -8,7 +8,7 @@ The Vue entry imports `marked`. The build keeps that import because `vite.config
 
 Move `marked` to `dependencies`, as `GUIChatPluginMarkdown` and `GUIChatPluginTextResponse` do.
 
-- A peer dependency would make every host install `marked` by hand.
+- A peer dependency would impose an unnecessary version constraint on hosts and could require manual installation with some package managers.
 - Bundling it would put a second copy into hosts that already use it.
 
 ## Test
