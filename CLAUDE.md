@@ -19,6 +19,7 @@ https://github.com/receptron/GUIChatPluginTemplate/blob/main/CLAUDE.md
 ### Dependencies
 - `gui-chat-protocol`: Core protocol for GUI Chat plugins
 - `marked`: Renders the summary in the Vue view. The build keeps it external, so it must stay in `dependencies`
+- `dompurify`: Cleans the HTML that `marked` produces. Use `renderMarkdown` for anything shown with `v-html`. Also external
 
 ## Updating This Document
 

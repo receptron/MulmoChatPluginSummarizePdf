@@ -17,12 +17,13 @@ export default defineConfig({
       fileName: (format, entryName) => `${entryName}.${format === "es" ? "js" : "cjs"}`,
     },
     rollupOptions: {
-      external: ["vue", "marked"],
+      external: ["vue", "marked", "dompurify"],
       output: {
         exports: "named",
         globals: {
           vue: "Vue",
           marked: "marked",
+          dompurify: "DOMPurify",
         },
         assetFileNames: "style.[ext]",
       },
