@@ -18,9 +18,9 @@
 
 <script setup lang="ts">
 import { ref, watch, computed } from "vue";
-import { marked } from "marked";
 import type { ToolResult } from "gui-chat-protocol";
 import type { PdfToolData } from "../core/types";
+import { renderMarkdown } from "./renderMarkdown";
 import { TOOL_NAME } from "../core/plugin";
 
 const props = defineProps<{
@@ -45,7 +45,7 @@ watch(
 const renderedSummary = computed(() => {
   const summary = pdfData.value?.summary;
   if (!summary) return "";
-  return marked(summary);
+  return renderMarkdown(summary);
 });
 
 async function loadPdf(result: ToolResult<PdfToolData>) {
